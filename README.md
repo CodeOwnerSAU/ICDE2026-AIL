@@ -1,6 +1,6 @@
 # Welcome to AIL
 
-![icde2026_logo_simple](C:\Users\Xing\Desktop\ICDE2026_Code\icde2026_logo_simple.png)
+![icde2026_logo_simple](icde2026_logo_simple.png)
 
 ## 🚀 Welcome to the repo of AIL
 
@@ -10,7 +10,7 @@ The source code for the ICDE 2026 paper under review: *When the Shortest Path Co
 
 we build an Algorithm Integration Library (AIL) to tailor the optimal algorithm for route planning based on the current specific *ORCSK* query, considering both response time and path distance.
 
-![AILOverview_01](C:\Users\Xing\Desktop\ICDE2026_Code\AILOverview_01.png)
+![AILOverview_01](AILOverview_01.png)
 
 ## 📦 Data set
 
